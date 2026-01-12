@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "4163056136",
+    "project_id": "pgfinder-e2ec6",
+    "storage_bucket": "pgfinder-e2ec6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4163056136:android:8b4222ad47ffaf06dcd7bd",
+        "android_client_info": {
+          "package_name": "com.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq4-jblYJzdTfsvaBRWcEkyVlQxDCVNU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
